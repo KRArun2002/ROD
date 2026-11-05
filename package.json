@@ -1,0 +1,43 @@
+{
+  "name": "real-time-object-detection",
+  "version": "1.0.0",
+  "description": "Real-Time Object Detection",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "install:all": "cd frontend/webapp-react && npm install && cd ../../backend && npm install",
+    "frontend": "cd frontend/webapp-react && npm run dev",
+    "backend": "cd backend && node index.js",
+    "inference:setup": "cd inference-service && python3 -m venv .venv && .venv/bin/pip install --upgrade pip && .venv/bin/pip install -r requirements.txt",
+    "inference": "cd inference-service && .venv/bin/python -m uvicorn model:app --host 0.0.0.0 --port 8000",
+    "inference:setup:win": "cd inference-service && python -m venv .venv && .venv\\Scripts\\pip install --upgrade pip && .venv\\Scripts\\pip install -r requirements.txt",
+    "inference:win": "cd inference-service && .venv\\Scripts\\python -m uvicorn model:app --host 0.0.0.0 --port 8000",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\" \"npm run inference\"",
+    "dev:win": "concurrently \"npm run backend\" \"npm run frontend\" \"npm run inference:win\"",
+    "test:setup": "cd inference-service && pip install -r testing_requirements.txt",
+    "test": "concurrently \"cd inference-service && python3 -m pytest Integration_tests.py -v\" \"cd inference-service && python3 -m pytest Unit_tests.py -v\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Timed-Automation-Solutions/Real-Time-Object-Detection.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Timed-Automation-Solutions/Real-Time-Object-Detection/issues"
+  },
+  "homepage": "https://github.com/Timed-Automation-Solutions/Real-Time-Object-Detection#readme",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "form-data": "^4.0.5",
+    "node-fetch": "^2.7.0",
+    "pino": "^10.3.1",
+    "pino-http": "^11.0.0",
+    "pino-pretty": "^13.1.3",
+    "werift": "^0.23.0"
+  }
+}

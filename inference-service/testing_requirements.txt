@@ -1,0 +1,28 @@
+numpy>=1.23
+opencv-python>=4.8
+torch>=2.1
+fastapi>=0.110
+uvicorn>=0.23
+
+# testing stack
+pytest>=7.4
+pytest-mock>=3.12
+unittest2; python_version < "3.11"
+python-multipart>=0.0.9
+requests>=2.31
+python-dotenv>=1.0
+supervision>=0.19
+pytest-asyncio
+# detection model frameworks
+rfdetr>=0.1.0
+
+# image/video encoding support
+Pillow>=10.0
+
+# last.ckpt file is required to run integration tests
+
+# FastAPI test client dependency
+httpx>=0.25
+
+# optional but commonly required by cv2 pipelines
+scipy>=1.10

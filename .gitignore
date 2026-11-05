@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+key.json
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor directories
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+inference-service/rf-detr-medium.pth
+inference-service/rf-detr/last.ckpt
+inference-service/rf-detr/rf-detr-medium.pth
+inference-service/rf-detr/40epochs.ckpt
+inference-service/40-epochs-rf-detr-medium.pth
+inference-service/second_mobilenetv3_color_class_names.json
+inference-service/second_mobilenetv3_color_finetuned_epochs.pt
+inference-service/second_mobilenetv3_color_class_names.json
+inference-service/second_mobilenetv3_color_finetuned_epochs.pt
+*.ckpt

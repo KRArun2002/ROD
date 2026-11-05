@@ -1,0 +1,67 @@
+{
+  "active_dataset": "combined",
+
+  "datasets": {
+    "combined": {
+      "classes": [
+        "objects",
+        "awningtricycle",
+        "bicycle",
+        "boat",
+        "bus",
+        "car",
+        "motor",
+        "person",
+        "sealion",
+        "shark",
+        "tricycle",
+        "truck",
+        "van"
+      ]
+    },
+
+    "marine": {
+      "classes": [
+        "boat",
+        "dolphin",
+        "person",
+        "sealion",
+        "shark"
+      ]
+    },
+
+    "vehicles": {
+      "classes": [
+        "awningtricycle",
+        "bicycle",
+        "bus",
+        "car",
+        "motor",
+        "person",
+        "tricycle",
+        "truck",
+        "van"
+      ]
+    }
+  },
+
+  "colour_classification_classes": ["car", "van", "truck", "bus"],
+  "ignore_classes": ["objects", "background_or_unknown", "unknown"],
+
+  "class_colors": {
+    "objects": [200, 200, 200],
+    "awningtricycle": [0, 165, 255],
+    "bicycle": [0, 255, 0],
+    "boat": [255, 100, 0],
+    "bus": [0, 0, 255],
+    "car": [0, 255, 255],
+    "motor": [255, 0, 255],
+    "person": [255, 255, 0],
+    "sealion": [100, 200, 255],
+    "shark": [255, 50, 50],
+    "tricycle": [180, 0, 255],
+    "truck": [50, 150, 255],
+    "van": [0, 200, 150],
+    "dolphin": [255, 180, 80]
+  }
+}

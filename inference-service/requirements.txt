@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+opencv-python-headless
+torch
+torchvision
+supervision
+Pillow
+python-dotenv
+python-json-logger
+requests
+python-multipart
+rfdetr[train,loggers]
+asyncio

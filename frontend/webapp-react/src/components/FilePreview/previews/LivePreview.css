@@ -1,0 +1,121 @@
+.lp-badge {
+  font-size:     0.7rem;
+  font-weight:   600;
+  padding:       2px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+.lp-badge--idle       { background: #444; color: #aaa; }
+.lp-badge--connecting { background: #854; color: #fda; }
+.lp-badge--live       { background: #284; color: #afa; }
+.lp-badge--error      { background: #622; color: #faa; }
+
+/* Main content layout: video on left, detections on right */
+.vp-body {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 0.9fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+/* Left video section */
+.vp-video-col {
+  min-width: 0;
+}
+
+/* Right detections section */
+.vp-table-col {
+  min-width: 280px;
+  max-height: 100%;
+}
+
+/* Bounded video area */
+.lp-video-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+  border-radius: 10px;
+}
+
+/* Actual video */
+.vp-player {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Bounding-box overlay */
+.lp-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Make detection tables fit nicely on the right */
+.vp-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.vp-table th,
+.vp-table td {
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.vp-count {
+  font-weight: 700;
+  text-align: right;
+}
+
+/* Vehicle color swatch (inline square) */
+.lp-color-swatch {
+  display:        inline-block;
+  width:          10px;
+  height:         10px;
+  border-radius:  2px;
+  border:         1px solid rgba(0, 0, 0, 0.2);
+  margin-right:   5px;
+  vertical-align: middle;
+  flex-shrink:    0;
+}
+
+.lp-color-conf {
+  color:     #aaa;
+  font-size: 0.85em;
+}
+
+/* ── error message and hint ──────────────────────────────── */
+.lp-error-msg {
+  font-size:     13px;
+  color:         #c0392b;
+  background:    #fdf0ee;
+  border:        1px solid #f5c6c2;
+  border-radius: 4px;
+  padding:       7px 10px;
+  margin:        4px 0 0;
+}
+
+.lp-hint {
+  font-size:  13px;
+  color:      #888;
+  font-style: italic;
+  margin:     4px 0 0;
+}
+
+/* Responsive fallback: stack on smaller screens */
+@media (max-width: 900px) {
+  .vp-body {
+    grid-template-columns: 1fr;
+  }
+
+  .vp-table-col {
+    min-width: 0;
+  }
+}

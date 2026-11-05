@@ -1,0 +1,6 @@
+torch
+torchvision
+roboflow
+python-dotenv
+numpy
+matplotlib
