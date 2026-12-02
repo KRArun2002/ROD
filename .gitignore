@@ -52,3 +52,6 @@ inference-service/second_mobilenetv3_color_finetuned_epochs.pt
 inference-service/second_mobilenetv3_color_class_names.json
 inference-service/second_mobilenetv3_color_finetuned_epochs.pt
 *.ckpt
+
+# RISER prototype: downloaded creator videos (not redistributable)
+riser/videos/

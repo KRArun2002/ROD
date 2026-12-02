@@ -1,0 +1,34 @@
+{
+  "carexpert": {
+    "name": "CarExpert",
+    "handle": "@CarExpert",
+    "platform": "YouTube",
+    "channel_url": "https://www.youtube.com/",
+    "location": "Australia",
+    "niche": ["Car reviews", "Automotive news"],
+    "bio": "Australian car reviews, comparisons and buying advice.",
+    "followers": "2M",
+    "avatar_initials": "CE",
+    "video": {
+      "title": "Ronald the $800 Integra Racing Against 16 Cars!",
+      "url": "https://youtube.com/shorts/hIzKEt__76I?si=M8uuBS7iquQHOPrY",
+      "published": "2026-11-01"
+    }
+  },
+  "supercar-blondie": {
+    "name": "Supercar Blondie",
+    "handle": "@supercarblondie",
+    "platform": "YouTube",
+    "channel_url": "https://www.youtube.com/@supercarblondie",
+    "location": "Australian-born, Dubai-based",
+    "niche": ["Supercars", "Lifestyle", "Entertainment"],
+    "bio": "Supercars, hypercars and the people who own them.",
+    "followers": "1M",
+    "avatar_initials": "SB",
+    "video": {
+      "title": "Inside $100,000,000 Private Car Collection",
+      "url": "https://youtube.com/shorts/duUDc0DAo1s?si=JG5qKB4bwU9z777e",
+      "published": "2026-11-01"
+    }
+  }
+}

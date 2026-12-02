@@ -1,0 +1,221 @@
+{
+  "slug": "carexpert",
+  "analysis": {
+    "generated_at": "2026-11-06T02:22:42+00:00",
+    "model": "RF-DETR Medium (fine-tuned, 40 epochs) + MobileNetV3 colour classifier",
+    "device": "cpu",
+    "sample_fps": 4.0,
+    "frames_analysed": 57,
+    "video_duration_s": 15.1,
+    "resolution": "720x1280",
+    "processing_s": 18.9,
+    "threshold": 0.2
+  },
+  "stats": {
+    "car_screen_time": 0.772,
+    "car_seconds": 11.0,
+    "longest_car_stretch_s": 11.0,
+    "avg_cars_when_present": 4.52,
+    "peak_cars_in_frame": 8,
+    "distinct_cars": 23,
+    "distinct_vehicles": 26,
+    "car_detections": 272,
+    "avg_car_frame_coverage": 0.1,
+    "prominence": {
+      "hero": 0.0,
+      "featured": 0.864,
+      "background": 0.136
+    },
+    "colours": [
+      {
+        "colour": "black",
+        "count": 12,
+        "share": 0.522
+      },
+      {
+        "colour": "red",
+        "count": 3,
+        "share": 0.13
+      },
+      {
+        "colour": "green",
+        "count": 3,
+        "share": 0.13
+      },
+      {
+        "colour": "white",
+        "count": 3,
+        "share": 0.13
+      },
+      {
+        "colour": "blue",
+        "count": 2,
+        "share": 0.087
+      }
+    ],
+    "classes": [
+      {
+        "class": "car",
+        "screen_time": 0.772,
+        "detections": 272
+      },
+      {
+        "class": "person",
+        "screen_time": 0.281,
+        "detections": 137
+      },
+      {
+        "class": "van",
+        "screen_time": 0.246,
+        "detections": 22
+      },
+      {
+        "class": "bicycle",
+        "screen_time": 0.175,
+        "detections": 33
+      },
+      {
+        "class": "awningtricycle",
+        "screen_time": 0.07,
+        "detections": 4
+      },
+      {
+        "class": "motor",
+        "screen_time": 0.035,
+        "detections": 3
+      },
+      {
+        "class": "boat",
+        "screen_time": 0.018,
+        "detections": 1
+      },
+      {
+        "class": "tricycle",
+        "screen_time": 0.018,
+        "detections": 1
+      }
+    ]
+  },
+  "timeline": {
+    "bin_s": 0.26,
+    "cars": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      2,
+      6,
+      7,
+      7,
+      5,
+      5,
+      5,
+      4,
+      4,
+      3,
+      2,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      4,
+      4,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      1,
+      7,
+      7,
+      7,
+      8,
+      8,
+      0
+    ]
+  },
+  "keyframes": [
+    {
+      "src": "/riser/carexpert/keyframe-1.jpg",
+      "t": 3.7,
+      "cars": 5,
+      "colours": [
+        "black",
+        "red"
+      ]
+    },
+    {
+      "src": "/riser/carexpert/keyframe-2.jpg",
+      "t": 6.9,
+      "cars": 0,
+      "colours": []
+    },
+    {
+      "src": "/riser/carexpert/keyframe-3.jpg",
+      "t": 10.4,
+      "cars": 4,
+      "colours": [
+        "black",
+        "blue",
+        "red",
+        "white"
+      ]
+    },
+    {
+      "src": "/riser/carexpert/keyframe-4.jpg",
+      "t": 14.7,
+      "cars": 8,
+      "colours": [
+        "black",
+        "blue",
+        "green",
+        "red",
+        "white"
+      ]
+    }
+  ],
+  "cover": "/riser/carexpert/cover.jpg",
+  "creator": {
+    "name": "CarExpert",
+    "handle": "@CarExpert",
+    "platform": "YouTube",
+    "channel_url": "https://www.youtube.com/",
+    "location": "Australia",
+    "niche": [
+      "Car reviews",
+      "Automotive news"
+    ],
+    "bio": "Australian car reviews, comparisons and buying advice.",
+    "followers": null,
+    "avatar_initials": "CE",
+    "video": {
+      "title": "FILL IN: title of the latest video you downloaded",
+      "url": "https://www.youtube.com/watch?v=FILL_IN",
+      "published": "2026-11-01"
+    }
+  }
+}

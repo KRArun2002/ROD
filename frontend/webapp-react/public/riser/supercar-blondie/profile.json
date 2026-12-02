@@ -1,0 +1,223 @@
+{
+  "slug": "supercar-blondie",
+  "analysis": {
+    "generated_at": "2026-11-06T02:23:24+00:00",
+    "model": "RF-DETR Medium (fine-tuned, 40 epochs) + MobileNetV3 colour classifier",
+    "device": "cpu",
+    "sample_fps": 4.0,
+    "frames_analysed": 57,
+    "video_duration_s": 14.2,
+    "resolution": "720x1280",
+    "processing_s": 26.6,
+    "threshold": 0.2
+  },
+  "stats": {
+    "car_screen_time": 1.0,
+    "car_seconds": 14.2,
+    "longest_car_stretch_s": 14.2,
+    "avg_cars_when_present": 4.32,
+    "peak_cars_in_frame": 8,
+    "distinct_cars": 11,
+    "distinct_vehicles": 14,
+    "car_detections": 313,
+    "avg_car_frame_coverage": 0.172,
+    "prominence": {
+      "hero": 0.14,
+      "featured": 0.825,
+      "background": 0.035
+    },
+    "colours": [
+      {
+        "colour": "black",
+        "count": 5,
+        "share": 0.455
+      },
+      {
+        "colour": "white",
+        "count": 3,
+        "share": 0.273
+      },
+      {
+        "colour": "brown",
+        "count": 2,
+        "share": 0.182
+      },
+      {
+        "colour": "red",
+        "count": 1,
+        "share": 0.091
+      }
+    ],
+    "classes": [
+      {
+        "class": "car",
+        "screen_time": 1.0,
+        "detections": 313
+      },
+      {
+        "class": "person",
+        "screen_time": 1.0,
+        "detections": 2789
+      },
+      {
+        "class": "van",
+        "screen_time": 0.912,
+        "detections": 87
+      },
+      {
+        "class": "bicycle",
+        "screen_time": 0.298,
+        "detections": 21
+      },
+      {
+        "class": "motor",
+        "screen_time": 0.088,
+        "detections": 6
+      },
+      {
+        "class": "truck",
+        "screen_time": 0.035,
+        "detections": 3
+      },
+      {
+        "class": "bus",
+        "screen_time": 0.018,
+        "detections": 1
+      }
+    ]
+  },
+  "timeline": {
+    "bin_s": 0.25,
+    "cars": [
+      6,
+      4,
+      4,
+      6,
+      1,
+      8,
+      7,
+      7,
+      7,
+      6,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      6,
+      6,
+      5,
+      5,
+      4,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      4,
+      5,
+      5,
+      5,
+      5,
+      7
+    ]
+  },
+  "keyframes": [
+    {
+      "src": "/riser/supercar-blondie/keyframe-1.jpg",
+      "t": 0.2,
+      "cars": 4,
+      "colours": [
+        "black",
+        "brown",
+        "white"
+      ]
+    },
+    {
+      "src": "/riser/supercar-blondie/keyframe-2.jpg",
+      "t": 4.8,
+      "cars": 5,
+      "colours": [
+        "black",
+        "brown",
+        "white"
+      ]
+    },
+    {
+      "src": "/riser/supercar-blondie/keyframe-3.jpg",
+      "t": 7.8,
+      "cars": 2,
+      "colours": [
+        "purple",
+        "yellow"
+      ]
+    },
+    {
+      "src": "/riser/supercar-blondie/keyframe-4.jpg",
+      "t": 10.8,
+      "cars": 4,
+      "colours": [
+        "black",
+        "brown",
+        "white"
+      ]
+    },
+    {
+      "src": "/riser/supercar-blondie/keyframe-5.jpg",
+      "t": 13.8,
+      "cars": 5,
+      "colours": [
+        "black",
+        "red",
+        "white"
+      ]
+    }
+  ],
+  "cover": "/riser/supercar-blondie/cover.jpg",
+  "creator": {
+    "name": "Supercar Blondie",
+    "handle": "@supercarblondie",
+    "platform": "YouTube",
+    "channel_url": "https://www.youtube.com/@supercarblondie",
+    "location": "Australian-born, Dubai-based",
+    "niche": [
+      "Supercars",
+      "Lifestyle",
+      "Entertainment"
+    ],
+    "bio": "Supercars, hypercars and the people who own them.",
+    "followers": null,
+    "avatar_initials": "SB",
+    "video": {
+      "title": "FILL IN: title of the latest video you downloaded",
+      "url": "https://www.youtube.com/watch?v=FILL_IN",
+      "published": "2026-11-01"
+    }
+  }
+}
